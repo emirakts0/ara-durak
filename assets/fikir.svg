@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 270" width="780" height="270" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect x="1" y="1" width="778" height="268" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- doğrudan: dolu -->
+  <text x="36" y="85" font-size="15" font-weight="700" fill="#64748b">Doğrudan</text>
+  <line x1="190" y1="80" x2="710" y2="80" stroke="#cbd5e1" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="190" cy="80" r="9" fill="#fff" stroke="#94a3b8" stroke-width="4"/>
+  <circle cx="710" cy="80" r="9" fill="#fff" stroke="#94a3b8" stroke-width="4"/>
+  <rect x="410" y="67" width="80" height="26" rx="13" fill="#fee2e2"/>
+  <text x="450" y="85" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="middle">Dolu</text>
+  <text x="190" y="114" font-size="15" fill="#475569" text-anchor="middle">Ankara</text>
+  <text x="710" y="114" font-size="15" fill="#475569" text-anchor="middle">İstanbul</text>
+
+  <!-- ara durak ile: iki bilet -->
+  <text x="36" y="190" font-size="15" font-weight="700" fill="#0f766e">Ara Durak</text>
+  <line x1="190" y1="185" x2="450" y2="185" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+  <line x1="450" y1="185" x2="710" y2="185" stroke="#14b8a6" stroke-width="6" stroke-linecap="round"/>
+  <rect x="280" y="140" width="80" height="26" rx="13" fill="#ccfbf1"/>
+  <text x="320" y="158" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">1. bilet</text>
+  <rect x="540" y="140" width="80" height="26" rx="13" fill="#ccfbf1"/>
+  <text x="580" y="158" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">2. bilet</text>
+  <circle cx="190" cy="185" r="9" fill="#fff" stroke="#0f766e" stroke-width="4"/>
+  <circle cx="450" cy="185" r="11" fill="#0f766e" stroke="#fff" stroke-width="4"/>
+  <circle cx="710" cy="185" r="9" fill="#fff" stroke="#14b8a6" stroke-width="4"/>
+  <text x="190" y="219" font-size="15" fill="#475569" text-anchor="middle">Ankara</text>
+  <text x="450" y="219" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">Eskişehir</text>
+  <text x="450" y="240" font-size="13" fill="#0f766e" text-anchor="middle">koltuk değiştir ya da aktarma</text>
+  <text x="710" y="219" font-size="15" fill="#475569" text-anchor="middle">İstanbul</text>
+</svg>
